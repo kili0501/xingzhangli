@@ -1,0 +1,1878 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>幸章力 · 双人档案 | XING ZHANGLI FAN ARCHIVE</title>
+<meta name="description" content="幸卓辉 × 章明伯 双人安利站：作品、杂志、商务、线下活动、物料全档案。">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Archivo+Black&family=Bebas+Neue&family=Noto+Sans+SC:wght@300;400;500;700;900&family=Noto+Serif+SC:wght@400;700;900&display=swap">
+<style>
+/* ===== 基础变量 ===== */
+:root{
+  --klein:#002FA7;
+  --klein-deep:#00144D;
+  --klein-ink:#000B2E;
+  --klein-lit:#2B57D6;
+  --paper:#F0EFE9;
+  --paper-2:#E2E0D6;
+  --ink:#06070C;
+  --ink-2:#111318;
+  --line:rgba(255,255,255,.22);
+  --line-dark:rgba(6,7,12,.18);
+  --f-display:"Archivo Black","Noto Sans SC",sans-serif;
+  --f-label:"Bebas Neue","Noto Sans SC",sans-serif;
+  --f-han:"Noto Sans SC","PingFang SC",sans-serif;
+  --f-serif:"Noto Serif SC",serif;
+  --pad:clamp(18px,4vw,68px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--ink);color:#fff;
+  font-family:var(--f-han);font-weight:400;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--klein-lit);color:#fff}
+.wrap{max-width:1500px;margin:0 auto;padding:0 var(--pad)}
+section{scroll-margin-top:70px;position:relative}
+
+/* ===== 噪点 / 纹理 ===== */
+.grain{
+  position:fixed;inset:0;z-index:9990;pointer-events:none;opacity:.14;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='140'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+}
+.dots{
+  background-image:radial-gradient(circle,currentColor 1px,transparent 1.2px);
+  background-size:9px 9px;
+}
+
+/* ===== 顶部信息条 ===== */
+.topline{
+  background:var(--klein-ink);color:rgba(255,255,255,.5);
+  font-family:var(--f-label);font-size:11px;letter-spacing:.22em;text-transform:uppercase;
+  border-bottom:1px solid rgba(255,255,255,.12);
+  overflow:hidden;white-space:nowrap;height:26px;display:flex;align-items:center;
+}
+.topline .track{display:flex;gap:0;will-change:transform;animation:marq 42s linear infinite}
+.topline span{padding-right:44px}
+@keyframes marq{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+
+/* ===== 导航 ===== */
+.nav{
+  position:sticky;top:0;z-index:900;
+  background:rgba(6,7,12,.82);
+  -webkit-backdrop-filter:blur(14px) saturate(1.2);backdrop-filter:blur(14px) saturate(1.2);
+  border-bottom:1px solid rgba(255,255,255,.14);
+  transition:background .35s ease;
+}
+.nav__in{display:flex;align-items:center;justify-content:space-between;height:58px;gap:18px}
+.nav__links{display:flex;align-items:center;gap:clamp(10px,2vw,30px)}
+.nav__links a{
+  font-family:var(--f-label);font-size:15px;letter-spacing:.14em;text-transform:uppercase;
+  padding:4px 2px;position:relative;opacity:.72;transition:opacity .2s ease;
+  display:flex;align-items:baseline;gap:6px;
+}
+.nav__links a i{font-family:var(--f-han);font-style:normal;font-weight:500;font-size:12px;letter-spacing:.06em;opacity:.55}
+.nav__links a::after{content:"";position:absolute;left:0;bottom:-2px;height:1px;width:0;background:#fff;transition:width .3s ease}
+.nav__links a:hover,.nav__links a.on{opacity:1}
+.nav__links a:hover::after,.nav__links a.on::after{width:100%}
+.nav__logo{
+  font-family:var(--f-display);font-size:20px;letter-spacing:-.03em;white-space:nowrap;
+  display:flex;align-items:center;gap:8px;
+}
+.nav__logo b{color:var(--klein-lit);font-size:11px;font-family:var(--f-label);letter-spacing:.2em;border:1px solid var(--klein-lit);padding:2px 6px;font-weight:400}
+.nav__prog{position:absolute;left:0;bottom:-1px;height:2px;background:var(--klein-lit);width:0;z-index:2}
+
+/* ===== 通用排版 ===== */
+.eyebrow{
+  font-family:var(--f-label);font-size:13px;letter-spacing:.32em;text-transform:uppercase;
+  display:flex;align-items:center;gap:12px;
+}
+.eyebrow::before{content:"";width:38px;height:1px;background:currentColor;opacity:.7}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.sec-title{font-family:var(--f-display);font-size:clamp(2.4rem,6.4vw,5.6rem);line-height:.85;letter-spacing:-.03em;text-transform:uppercase;margin:0}
+.sec-title small{display:block;font-family:var(--f-han);font-weight:900;font-size:clamp(1.5rem,4vw,2.6rem);letter-spacing:-.04em;margin-top:.32em}
+.sec-num{font-family:var(--f-label);font-size:13px;letter-spacing:.3em;opacity:.55;padding-bottom:10px}
+.lede{max-width:52ch;font-size:15px;line-height:1.95;font-weight:300;letter-spacing:.02em}
+.hr{height:1px;background:var(--line);border:0;margin:0}
+.hr--dark{background:var(--line-dark)}
+
+/* 裁切标记 */
+.crop{position:relative}
+.crop::before,.crop::after{
+  content:"";position:absolute;width:14px;height:14px;pointer-events:none;opacity:.85;
+}
+.crop::before{top:-7px;left:-7px;border-top:1px solid currentColor;border-left:1px solid currentColor}
+.crop::after{bottom:-7px;right:-7px;border-bottom:1px solid currentColor;border-right:1px solid currentColor}
+
+/* 条码 */
+.barcode{
+  height:30px;color:currentColor;
+  background-image:repeating-linear-gradient(90deg,currentColor 0 1px,transparent 1px 3px,currentColor 3px 5px,transparent 5px 6px,currentColor 6px 9px,transparent 9px 12px,currentColor 12px 13px,transparent 13px 16px);
+}
+.barcode--ink{color:var(--ink)}
+
+/* 双色调 */
+.duo{background:var(--klein);overflow:hidden}
+.duo img{filter:grayscale(1) contrast(1.12) brightness(1.03);mix-blend-mode:luminosity}
+.bw img{filter:grayscale(1) contrast(1.12)}
+
+/* 胶带 */
+.tape{
+  position:absolute;height:26px;width:104px;background:rgba(240,239,233,.72);
+  -webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px);
+  box-shadow:0 1px 3px rgba(0,0,0,.18);
+  mix-blend-mode:normal;
+}
+
+/* ===== HERO ===== */
+.hero{background:var(--klein);color:#fff;overflow:hidden;position:relative;padding:0 0 clamp(40px,7vw,90px)}
+.hero::before{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+  background:
+    radial-gradient(120% 90% at 15% 0%,rgba(255,255,255,.16),transparent 60%),
+    radial-gradient(90% 70% at 100% 100%,rgba(0,10,45,.55),transparent 65%);
+}
+.hero__grid{
+  position:relative;display:grid;grid-template-columns:1.02fr .98fr;
+  gap:clamp(16px,3vw,44px);align-items:start;
+  padding-top:clamp(26px,4vw,48px);
+}
+.hero__top{grid-column:1/-1;display:flex;justify-content:space-between;align-items:flex-start;gap:20px;flex-wrap:wrap}
+.hero__top .eyebrow{opacity:.9}
+.hero__code{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.hero__code .barcode{width:150px;opacity:.9}
+.hero__code small{font-family:var(--f-label);font-size:10px;letter-spacing:.28em;opacity:.72}
+
+.hero__title{position:relative;grid-column:1/-1;margin:clamp(10px,2vw,26px) 0 0}
+.hero__title h1{
+  margin:0;font-family:var(--f-han);font-weight:900;
+  font-size:clamp(4.6rem,17.5vw,15rem);line-height:.78;letter-spacing:-.07em;
+  display:flex;align-items:baseline;gap:.02em;
+}
+.hero__title h1 span:nth-child(2){color:transparent;-webkit-text-stroke:1.4px rgba(255,255,255,.9);text-stroke:1.4px rgba(255,255,255,.9)}
+.hero__title .latin{
+  position:absolute;right:0;top:-.4em;font-family:var(--f-label);font-size:clamp(13px,1.4vw,18px);
+  letter-spacing:.42em;writing-mode:vertical-rl;opacity:.85;
+}
+.hero__sub{
+  grid-column:1/-1;display:flex;gap:18px;align-items:baseline;flex-wrap:wrap;
+  border-top:1px solid rgba(255,255,255,.5);border-bottom:1px solid rgba(255,255,255,.5);
+  padding:10px 0;margin-top:6px;
+  font-family:var(--f-label);letter-spacing:.26em;font-size:13px;text-transform:uppercase;
+}
+.hero__sub b{font-family:var(--f-han);font-weight:700;letter-spacing:.08em;font-size:14px}
+
+/* 拼贴照片 */
+.collage{position:relative;padding:clamp(6px,2vw,26px) 0}
+.photo{position:relative;overflow:hidden;background:var(--klein-deep)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.photo::after{content:"";position:absolute;inset:0;border:1px solid rgba(255,255,255,.28);pointer-events:none}
+.frame-line{position:absolute;border:1px solid rgba(255,255,255,.9);pointer-events:none;z-index:3}
+.label-chip{
+  position:absolute;z-index:4;background:var(--paper);color:var(--ink);
+  font-family:var(--f-label);font-size:11.5px;letter-spacing:.16em;padding:5px 8px;
+  transform:rotate(-1.6deg);box-shadow:0 6px 18px rgba(0,0,0,.28);white-space:nowrap;max-width:92%;
+  overflow:hidden;text-overflow:ellipsis;
+}
+.collage__a{width:64%;margin-left:2%;transform:rotate(-2.2deg);z-index:2}
+.collage__a .photo{aspect-ratio:3/4}
+.collage__b{position:absolute;right:0;top:12%;width:56%;transform:rotate(2.6deg);z-index:3}
+.collage__b .photo{aspect-ratio:3/4}
+.collage__a .frame-line{inset:18px -18px -18px 18px}
+.collage__b .frame-line{inset:-16px 16px 16px -16px;border-color:rgba(255,255,255,.55)}
+.collage__note{
+  position:relative;margin-top:clamp(16px,2.4vw,26px);width:100%;z-index:1;
+  font-size:12.5px;line-height:1.9;font-weight:300;color:rgba(255,255,255,.88);
+  border-left:1px solid rgba(255,255,255,.6);padding-left:12px;
+}
+
+/* 成员卡 */
+.duo-cards{display:flex;flex-direction:column;gap:clamp(14px,2vw,22px);padding-top:clamp(10px,3vw,30px)}
+.pcard{
+  border:1px solid rgba(255,255,255,.5);padding:clamp(14px,2vw,22px);
+  background:rgba(0,10,45,.28);
+  -webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);
+  position:relative;
+}
+.pcard:nth-child(2){margin-left:clamp(0px,3vw,44px)}
+.pcard__row{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-bottom:1px solid rgba(255,255,255,.28);padding-bottom:8px;margin-bottom:10px}
+.pcard h3{margin:0;font-size:clamp(1.3rem,2.4vw,1.8rem);font-weight:900;letter-spacing:-.03em}
+.pcard h3 em{font-style:normal;font-family:var(--f-label);font-size:12px;letter-spacing:.24em;display:block;opacity:.7;font-weight:400;margin-top:4px}
+.pcard__tag{font-family:var(--f-label);font-size:11px;letter-spacing:.24em;opacity:.8;white-space:nowrap}
+.pcard dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:0;font-size:12.5px;font-weight:300;line-height:1.7}
+.pcard dt{font-family:var(--f-label);letter-spacing:.2em;opacity:.6;font-size:11px;padding-top:2px}
+.pcard dd{margin:0}
+.hero__foot{
+  grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;
+  margin-top:clamp(20px,4vw,46px);padding-top:14px;border-top:1px solid rgba(255,255,255,.35);
+  font-family:var(--f-label);letter-spacing:.24em;font-size:11px;opacity:.8;
+}
+.scroll-hint{display:flex;align-items:center;gap:8px}
+.scroll-hint i{display:block;width:1px;height:22px;background:currentColor;animation:drop 1.8s ease-in-out infinite}
+@keyframes drop{0%,100%{transform:scaleY(.4);opacity:.4}50%{transform:scaleY(1);opacity:1}}
+
+/* ===== 跑马灯 ===== */
+.ticker{
+  background:var(--klein-deep);border-top:1px solid rgba(255,255,255,.16);border-bottom:1px solid rgba(255,255,255,.16);
+  overflow:hidden;white-space:nowrap;padding:12px 0;
+}
+.ticker__track{display:flex;width:max-content;animation:marq 34s linear infinite}
+.ticker__track span{
+  font-family:var(--f-display);font-size:clamp(18px,2.6vw,30px);letter-spacing:-.01em;
+  padding-right:34px;text-transform:uppercase;opacity:.92;
+}
+.ticker__track span em{font-style:normal;color:var(--klein-lit);font-size:.6em;vertical-align:middle;padding:0 12px}
+
+/* ===== 档案 ===== */
+.dossier{background:var(--paper);color:var(--ink);padding:clamp(50px,8vw,110px) 0}
+.dossier__grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,64px);margin-top:clamp(26px,4vw,52px)}
+.dossier .statement{
+  font-family:var(--f-serif);font-weight:900;font-size:clamp(1.7rem,3.7vw,3.3rem);line-height:1.24;letter-spacing:-.02em;margin:0 0 .7em;
+}
+.dossier .statement u{text-decoration:none;background:linear-gradient(transparent 62%,rgba(0,47,167,.24) 62%)}
+.body-copy{font-size:14.5px;line-height:2.05;font-weight:400;color:#20222B;max-width:60ch}
+.body-copy + .body-copy{margin-top:1.1em}
+.body-copy b{font-weight:700;border-bottom:1px solid var(--klein);padding-bottom:1px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line-dark);margin-top:clamp(26px,4vw,46px);border:1px solid var(--line-dark)}
+.stat{background:var(--paper);padding:16px 14px}
+.stat b{display:block;font-family:var(--f-display);font-size:clamp(1.6rem,3vw,2.4rem);line-height:1;letter-spacing:-.02em}
+.stat span{font-family:var(--f-label);font-size:11px;letter-spacing:.22em;opacity:.6;display:block;margin-top:8px}
+.dossier__media{position:relative}
+.dossier__media .photo{aspect-ratio:3/4;transform:rotate(1.6deg);box-shadow:0 24px 60px rgba(0,20,77,.28)}
+.dossier__media .cap{
+  margin-top:16px;font-family:var(--f-label);font-size:11px;letter-spacing:.2em;opacity:.6;
+  display:flex;justify-content:space-between;gap:10px;
+}
+.stamp{
+  position:absolute;right:-10px;top:-14px;z-index:5;width:96px;height:96px;border-radius:50%;
+  background:var(--klein);color:#fff;display:grid;place-items:center;text-align:center;
+  font-family:var(--f-label);font-size:11px;letter-spacing:.18em;line-height:1.4;
+  transform:rotate(-12deg);box-shadow:0 10px 26px rgba(0,20,77,.35);
+}
+
+/* ===== 作品 ===== */
+.works{background:var(--ink);padding:clamp(50px,8vw,110px) 0;border-top:1px solid rgba(255,255,255,.1)}
+.works .sec-title{color:#fff}
+.works__grid{display:grid;grid-template-columns:1fr .46fr;gap:clamp(24px,4vw,54px);margin-top:clamp(26px,4vw,50px);align-items:start}
+.wtable{border-top:1px solid rgba(255,255,255,.28)}
+.wrow{
+  display:grid;grid-template-columns:46px minmax(0,1.15fr) minmax(0,.8fr) 72px 126px;
+  gap:12px;align-items:center;padding:14px 4px;border-bottom:1px solid rgba(255,255,255,.16);
+  cursor:pointer;color:inherit;text-decoration:none;
+  transition:background .25s ease,color .25s ease,padding .25s ease;
+}
+.wrow:hover .wrow__t{letter-spacing:.01em}
+.films{margin-top:clamp(40px,6vw,80px)}
+.films__head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-bottom:1px solid rgba(255,255,255,.3);padding-bottom:10px;margin-bottom:clamp(16px,3vw,28px);margin-top:clamp(28px,4vw,48px)}
+.films__head h3{margin:0;font-family:var(--f-display);font-size:clamp(1.4rem,3vw,2.2rem);letter-spacing:-.02em;text-transform:uppercase}
+.films__head span{font-family:var(--f-label);font-size:11px;letter-spacing:.24em;opacity:.55}
+
+.wrow:hover{background:var(--klein);padding-left:10px}
+.wrow__no{font-family:var(--f-label);font-size:12px;letter-spacing:.16em;opacity:.5}
+.wrow__t{font-size:clamp(15px,1.5vw,19px);font-weight:700;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wrow__r{font-size:12.5px;font-weight:300;opacity:.66;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wrow__y{font-family:var(--f-label);font-size:12px;letter-spacing:.14em;opacity:.6;text-align:right}
+.wrow__o{font-family:var(--f-label);font-size:11px;letter-spacing:.1em;text-align:right;opacity:.9;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wrow:hover .wrow__r,.wrow:hover .wrow__y,.wrow:hover .wrow__no{opacity:.9}
+.works__side{position:sticky;top:84px}
+.preview{position:relative;border:1px solid rgba(255,255,255,.26);background:var(--klein-deep);box-shadow:0 24px 60px rgba(0,0,0,.4)}
+.preview__img{aspect-ratio:3/4;position:relative;overflow:hidden;background:var(--klein)}
+.preview__img img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.12);mix-blend-mode:luminosity;transition:opacity .32s ease}
+.preview__tag{
+  position:absolute;left:0;right:0;bottom:0;padding:8px 10px;z-index:2;
+  font-family:var(--f-label);font-size:10px;letter-spacing:.2em;color:#fff;
+  background:linear-gradient(to top,rgba(0,10,45,.9),transparent);
+}
+.preview__now{padding:14px 14px 16px;border-top:1px solid rgba(255,255,255,.18)}
+.preview__now .no{font-family:var(--f-label);font-size:10px;letter-spacing:.24em;opacity:.6;display:block}
+.preview__now h3{margin:9px 0 7px;font-size:clamp(1.25rem,2vw,1.65rem);font-weight:900;letter-spacing:-.03em;line-height:1.15}
+.preview__now p{margin:0;font-size:12px;opacity:.72;letter-spacing:.04em;line-height:1.7}
+.preview__cap{
+  padding:10px 12px;display:flex;justify-content:space-between;gap:10px;
+  font-family:var(--f-label);font-size:11px;letter-spacing:.2em;opacity:.75;border-top:1px solid rgba(255,255,255,.2);
+}
+.works__note{font-size:12px;font-weight:300;opacity:.5;margin-top:14px;line-height:1.8}
+
+/* ===== SINGLE 列表：播放器 + 右侧等高 ===== */
+.works__grid{align-items:stretch}
+.works__side{position:relative;top:auto;display:flex}
+.preview{display:flex;flex-direction:column;width:100%;min-height:0}
+.preview__img{aspect-ratio:auto;flex:1 1 auto;min-height:120px}
+.preview__img img{object-position:50% 20%}
+.wrow{grid-template-columns:46px minmax(0,1.15fr) minmax(0,.8fr) 72px 126px 22px;cursor:pointer}
+.wrow__p{display:flex;align-items:flex-end;justify-content:flex-end;gap:2px;height:12px;opacity:0;transition:opacity .22s ease}
+.wrow__t{display:flex;align-items:center;gap:7px;min-width:0}
+.wrow__t>i{font-style:normal;min-width:0;overflow:hidden;text-overflow:ellipsis}
+.wrow__go{
+  flex:0 0 auto;width:15px;height:15px;display:grid;place-items:center;
+  font-size:9px;line-height:1;border:1px solid rgba(255,255,255,.26);
+  opacity:.42;text-decoration:none;transition:opacity .2s ease,background .2s ease,color .2s ease;
+}
+.wrow:hover .wrow__go{opacity:.85}
+.wrow__go:hover{background:#fff;color:var(--ink);border-color:#fff;opacity:1}
+.wrow:hover .wrow__p{opacity:.45}
+.wrow.playing .wrow__p{opacity:1}
+.wrow__p b{display:block;width:2px;height:4px;background:currentColor;border-radius:1px}
+.wrow.playing .wrow__p b{animation:eq .9s ease-in-out infinite}
+.wrow.playing .wrow__p b:nth-child(2){animation-delay:.18s}
+.wrow.playing .wrow__p b:nth-child(3){animation-delay:.36s}
+@keyframes eq{0%,100%{height:4px}50%{height:12px}}
+.player{display:flex;align-items:center;gap:10px;padding:10px 12px;border-top:1px solid rgba(255,255,255,.18);background:rgba(0,10,45,.42)}
+.player__btn{
+  width:34px;height:34px;flex:0 0 34px;display:grid;place-items:center;
+  border:1px solid rgba(255,255,255,.42);background:transparent;color:#fff;cursor:pointer;
+  font-size:11px;line-height:1;transition:.22s ease;
+}
+.player__btn:hover{background:var(--klein);border-color:var(--klein)}
+.player__btn.on{background:#fff;color:var(--ink);border-color:#fff}
+.player__main{flex:1;min-width:0}
+.player__row{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-family:var(--f-label);font-size:10px;letter-spacing:.16em;opacity:.8;margin-bottom:8px}
+.player__row span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.player__row span:last-child{flex:0 0 auto;opacity:.6}
+.player__bar{position:relative;height:2px;background:rgba(255,255,255,.25);cursor:pointer}
+.player__bar i{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--klein-lit);pointer-events:none}
+.player__tag{font-family:var(--f-label);font-size:9px;letter-spacing:.18em;opacity:.5;border:1px solid rgba(255,255,255,.25);padding:3px 5px;flex:0 0 auto}
+.player.is-empty .player__tag{color:#fff;background:rgba(255,255,255,.14)}
+
+/* 单曲 */
+.singles{margin-top:clamp(40px,6vw,80px)}
+.singles__head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-bottom:1px solid rgba(255,255,255,.3);padding-bottom:10px;margin-bottom:clamp(16px,3vw,28px)}
+.singles__head h3{margin:0;font-family:var(--f-display);font-size:clamp(1.4rem,3vw,2.2rem);letter-spacing:-.02em;text-transform:uppercase}
+.singles__head span{font-family:var(--f-label);font-size:11px;letter-spacing:.24em;opacity:.55}
+.sgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(10px,1.6vw,18px)}
+.scard{position:relative;aspect-ratio:1;overflow:hidden;border:1px solid rgba(255,255,255,.2);background:#08122F;display:flex;flex-direction:column;justify-content:space-between;padding:12px}
+.scard__bg{position:absolute;inset:0;object-fit:cover;width:100%;height:100%;filter:grayscale(1) contrast(1.1);opacity:.7;mix-blend-mode:luminosity}
+.scard::before{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(160deg,rgba(0,47,167,.85),rgba(0,10,40,.4) 45%,rgba(0,0,0,.75));
+  z-index:1;
+}
+.scard__top,.scard__bot{position:relative;z-index:2;display:flex;justify-content:space-between;gap:8px;font-family:var(--f-label);font-size:10.5px;letter-spacing:.2em;opacity:.85}
+.scard h4{position:relative;z-index:2;margin:0;font-size:clamp(1.3rem,2.4vw,2rem);font-weight:900;letter-spacing:-.04em;line-height:1}
+.scard h4 em{display:block;font-style:normal;font-family:var(--f-label);font-size:10px;letter-spacing:.24em;opacity:.7;margin-top:8px}
+.scard--big{grid-column:span 2}
+.scard--big h4{font-size:clamp(1.9rem,3.6vw,3rem)}
+.scard:hover .scard__bg{transform:scale(1.04);transition:transform .9s ease}
+.scard__bg{transition:transform .9s ease}
+.slist{margin-top:clamp(22px,3vw,34px);display:flex;flex-wrap:wrap;gap:8px}
+.chip{
+  font-family:var(--f-label);font-size:11px;letter-spacing:.18em;padding:7px 12px;
+  border:1px solid rgba(255,255,255,.3);opacity:.8;transition:.25s ease;text-transform:uppercase;
+}
+.chip:hover{background:#fff;color:var(--ink);opacity:1}
+
+/* ===== 杂志 ===== */
+.mag{background:var(--paper);color:var(--ink);padding:clamp(50px,8vw,110px) 0}
+.mag__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,3vw,40px) clamp(14px,2.4vw,34px);margin-top:clamp(28px,4vw,56px)}
+.cover{position:relative;background:#fff;padding:0;box-shadow:0 18px 40px rgba(6,7,12,.16);transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s ease}
+.cover:hover{transform:translateY(-8px) rotate(0deg) !important;box-shadow:0 30px 60px rgba(6,7,12,.28);z-index:4}
+.cover:nth-child(1){transform:rotate(-1.4deg)}
+.cover:nth-child(2){transform:rotate(1.1deg)}
+.cover:nth-child(3){transform:rotate(-.7deg)}
+.cover:nth-child(4){transform:rotate(1.6deg)}
+.cover:nth-child(5){transform:rotate(-1.9deg)}
+.cover:nth-child(6){transform:rotate(.9deg)}
+.cover__img{position:relative;overflow:hidden;aspect-ratio:3/4;background:var(--klein)}
+.cover__img img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.08);transition:transform 1s ease}
+.cover:hover .cover__img img{transform:scale(1.03)}
+.cover__mast{
+  position:absolute;top:8px;left:10px;right:10px;z-index:3;color:#fff;
+  font-family:var(--f-display);font-size:clamp(15px,1.9vw,27px);line-height:.9;letter-spacing:-.035em;
+  text-shadow:0 2px 18px rgba(0,0,0,.55);white-space:nowrap;
+  overflow:hidden;text-overflow:clip;
+}
+.cover__issue{
+  position:absolute;left:10px;bottom:10px;z-index:3;color:#fff;font-family:var(--f-label);
+  font-size:10px;letter-spacing:.22em;background:var(--klein);padding:3px 7px;
+}
+.cover__feet{
+  display:flex;justify-content:space-between;align-items:center;gap:8px;padding:9px 10px;
+  font-family:var(--f-label);font-size:10.5px;letter-spacing:.16em;color:var(--ink);
+  border-top:1px solid var(--line-dark);
+}
+.cover__feet span:last-child{opacity:.55}
+.mag__note{
+  margin-top:clamp(22px,3vw,34px);font-size:11.5px;line-height:1.9;color:#4A4D57;
+  border-left:2px solid var(--klein);padding-left:12px;max-width:76ch;
+}
+.mag__credits{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(18px,3vw,44px);margin-top:clamp(26px,4vw,44px)}
+.credit h4{margin:0 0 8px;font-family:var(--f-display);font-size:.86rem;letter-spacing:.06em;text-transform:uppercase}
+.credit p{margin:0;font-size:12.5px;line-height:1.9;color:#3B3E48;font-weight:400}
+
+/* ===== 杂志 · 按刊名分组，同刊多图折叠 ===== */
+.mag__groups{margin-top:clamp(26px,4vw,50px);border-top:1px solid var(--line-dark)}
+.mgroup{
+  display:grid;grid-template-columns:minmax(150px,.24fr) 1fr;
+  gap:clamp(14px,2.6vw,36px);align-items:start;
+  padding:clamp(18px,2.6vw,32px) 0;border-bottom:1px solid var(--line-dark);
+}
+.mgroup__name{margin:0;font-family:var(--f-display);font-size:clamp(1.3rem,2.9vw,2.2rem);line-height:.9;letter-spacing:-.035em;text-transform:uppercase}
+.mgroup__meta{display:block;margin-top:10px;font-family:var(--f-label);font-size:10.5px;letter-spacing:.2em;opacity:.55}
+.mgroup__deck{display:flex;gap:7px;height:clamp(250px,31vw,420px)}
+.mshot{
+  position:relative;flex:0 0 56px;min-width:0;overflow:hidden;padding:0;border:0;
+  background:var(--klein);cursor:pointer;
+  transition:flex-basis .6s cubic-bezier(.2,.8,.2,1);
+}
+.mshot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.08);transition:filter .45s ease}
+.mshot:hover img{filter:none}
+.mshot.on{flex-basis:calc(100% - 63px)}
+.mgroup[data-n="3"] .mshot.on{flex-basis:calc(100% - 126px)}
+.mgroup[data-n="4"] .mshot.on{flex-basis:calc(100% - 189px)}
+.mshot__no{
+  position:absolute;left:50%;top:12px;transform:translateX(-50%);writing-mode:vertical-rl;
+  font-family:var(--f-label);font-size:10px;letter-spacing:.22em;color:#fff;
+  text-shadow:0 1px 6px rgba(0,0,0,.55);transition:opacity .3s ease;
+}
+.mshot.on .mshot__no{opacity:0}
+.mshot__mast{
+  position:absolute;top:10px;left:12px;right:12px;color:#fff;font-family:var(--f-display);
+  font-size:clamp(14px,1.7vw,24px);line-height:.92;letter-spacing:-.03em;
+  text-shadow:0 2px 16px rgba(0,0,0,.5);opacity:0;transition:opacity .35s ease;
+}
+.mshot.on .mshot__mast{opacity:1}
+.mshot__cap{
+  position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-between;
+  align-items:flex-end;gap:10px;padding:28px 12px 10px;
+  font-family:var(--f-label);font-size:10px;letter-spacing:.18em;color:#fff;
+  background:linear-gradient(to top,rgba(0,10,45,.86),transparent);
+  opacity:0;transition:opacity .35s ease;
+}
+.mshot.on .mshot__cap{opacity:1}
+@media (max-width:860px){
+  .mgroup{grid-template-columns:1fr;gap:12px}
+  .mgroup__deck{flex-direction:column;height:auto}
+  .mshot{flex:0 0 46px;height:46px;width:100%}
+  .mshot.on{flex:0 0 auto;height:auto;aspect-ratio:4/5}
+  .mshot__no{left:14px;top:50%;transform:translateY(-50%)}
+}
+
+/* ===== 商务 ===== */
+.biz{background:var(--klein-deep);color:#fff;padding:clamp(50px,8vw,110px) 0;overflow:hidden}
+.biz .sec-title{color:#fff}
+.biz__brands{margin:clamp(24px,4vw,44px) 0;border-top:1px solid rgba(255,255,255,.22);border-bottom:1px solid rgba(255,255,255,.22)}
+.bmarq{overflow:hidden;white-space:nowrap;padding:14px 0}
+.bmarq + .bmarq{border-top:1px solid rgba(255,255,255,.14)}
+.bmarq__track{display:flex;width:max-content;gap:0}
+.bmarq--l .bmarq__track{animation:marq 46s linear infinite}
+.bmarq--r .bmarq__track{animation:marq2 52s linear infinite}
+@keyframes marq2{from{transform:translate3d(-50%,0,0)}to{transform:translate3d(0,0,0)}}
+.bmarq span{
+  font-family:var(--f-display);font-size:clamp(20px,3.4vw,42px);letter-spacing:-.01em;
+  padding-right:28px;text-transform:uppercase;opacity:.9;
+}
+.bmarq span i{font-style:normal;color:var(--klein-lit);font-size:.55em;vertical-align:middle;padding-left:28px}
+.biz__grid{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(14px,2.2vw,26px)}
+.case{position:relative;border:1px solid rgba(255,255,255,.24);overflow:hidden;background:#001033}
+.case__img{aspect-ratio:4/3;overflow:hidden;position:relative}
+.case__img img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.12);transition:transform 1.1s ease}
+.case:hover .case__img img{transform:scale(1.05)}
+.case__body{padding:14px 16px 18px;display:flex;flex-direction:column;gap:8px}
+.case__body h3{margin:0;font-size:clamp(1.05rem,1.9vw,1.4rem);font-weight:900;letter-spacing:-.02em}
+.case__body p{margin:0;font-size:12.5px;line-height:1.85;font-weight:300;opacity:.78}
+.case__tag{font-family:var(--f-label);font-size:10.5px;letter-spacing:.22em;opacity:.7;display:flex;justify-content:space-between;gap:10px;border-top:1px solid rgba(255,255,255,.18);padding-top:9px;margin-top:4px}
+.case--wide{grid-column:span 2}
+.case--wide .case__img{aspect-ratio:16/7}
+.case--wide .case__img img{object-position:50% 16%}
+
+/* ===== 线下活动 ===== */
+.live{background:var(--paper-2);color:var(--ink);padding:clamp(50px,8vw,110px) 0}
+.stubs{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(16px,2.6vw,32px);margin-top:clamp(26px,4vw,50px)}
+.stub{
+  display:grid;grid-template-columns:.85fr 1fr;background:var(--paper);
+  box-shadow:0 14px 34px rgba(6,7,12,.14);position:relative;overflow:hidden;
+}
+.stub::before{
+  content:"";position:absolute;left:calc(46% - 1px);top:0;bottom:0;width:1px;
+  background:repeating-linear-gradient(180deg,var(--line-dark) 0 6px,transparent 6px 12px);
+}
+.stub__img{position:relative;overflow:hidden;min-height:220px}
+.stub__img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.08)}
+.stub__body{padding:clamp(12px,1.8vw,20px);display:flex;flex-direction:column;gap:8px;position:relative}
+.stub__date{font-family:var(--f-label);font-size:12px;letter-spacing:.22em;color:var(--klein)}
+.stub__body h3{margin:0;font-size:clamp(1.05rem,1.9vw,1.5rem);font-weight:900;line-height:1.15;letter-spacing:-.02em}
+.stub__body p{margin:0;font-size:12px;line-height:1.85;color:#3B3E48;font-weight:400}
+.stub__meta{
+  margin-top:auto;display:flex;justify-content:space-between;gap:8px;padding-top:10px;
+  border-top:1px solid var(--line-dark);font-family:var(--f-label);font-size:10px;letter-spacing:.18em;opacity:.6;
+}
+.stub__no{
+  position:absolute;right:10px;top:8px;font-family:var(--f-labm);font-family:var(--f-label);
+  font-size:10px;letter-spacing:.2em;color:var(--klein);opacity:.8;
+}
+
+/* ===== 物料 ===== */
+.media{background:var(--ink);color:#fff;padding:clamp(50px,8vw,110px) 0}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:clamp(20px,3vw,32px)}
+.filters button{
+  font-family:var(--f-han);font-size:12.5px;font-weight:500;letter-spacing:.04em;
+  background:transparent;color:#fff;border:1px solid rgba(255,255,255,.3);
+  padding:8px 16px;cursor:pointer;transition:.25s ease;border-radius:0;
+}
+.filters button em{font-family:var(--f-label);font-style:normal;letter-spacing:.16em;font-size:10px;opacity:.6;margin-left:6px}
+.filters button:hover{border-color:#fff}
+.filters button.on{background:var(--klein);border-color:var(--klein);color:#fff}
+.masonry{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(10px,1.4vw,16px);
+  margin-top:clamp(18px,3vw,30px);
+}
+.mitem{
+  position:relative;overflow:hidden;aspect-ratio:3/4;
+  background:#0B0E18;cursor:zoom-in;
+}
+.mitem img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.1);transition:transform .9s cubic-bezier(.2,.8,.2,1),opacity .3s}
+.mitem--note{
+  background:var(--klein);cursor:default;display:flex;flex-direction:column;
+  justify-content:space-between;padding:clamp(12px,1.6vw,18px);border:1px solid rgba(255,255,255,.25);
+}
+.mitem--note b{font-family:var(--f-display);font-size:clamp(1.2rem,2vw,1.9rem);line-height:.92;letter-spacing:-.03em;text-transform:uppercase}
+.mitem--note em{font-style:normal;font-family:var(--f-han);font-weight:500;font-size:12px;letter-spacing:.06em;opacity:.8;display:block;margin-top:10px;line-height:1.8}
+.mitem--note span{font-family:var(--f-label);font-size:10.5px;letter-spacing:.22em;opacity:.75}
+.mitem:hover img{transform:scale(1.04)}
+.mitem__ov{
+  position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;
+  padding:12px;opacity:0;transition:opacity .35s ease;
+  background:linear-gradient(to top,rgba(0,10,45,.85),rgba(0,47,167,.12) 55%,transparent);
+}
+.mitem:hover .mitem__ov{opacity:1}
+.mitem__ov b{font-size:13.5px;font-weight:700;letter-spacing:.01em}
+.mitem__ov span{font-family:var(--f-label);font-size:10.5px;letter-spacing:.2em;opacity:.8}
+.mitem__badge{
+  position:absolute;top:10px;left:10px;z-index:2;font-family:var(--f-label);font-size:10px;
+  letter-spacing:.2em;background:var(--klein);padding:4px 8px;
+}
+.mitem.hide{display:none}
+.play::after{
+  content:"";position:absolute;left:50%;top:50%;width:46px;height:46px;transform:translate(-50%,-50%);
+  border:1px solid rgba(255,255,255,.85);border-radius:50%;z-index:2;
+}
+.media__foot{margin-top:clamp(20px,3vw,30px);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-family:var(--f-label);font-size:11px;letter-spacing:.2em;opacity:.55}
+
+/* ===== 物料 · 时间轴 ===== */
+.timeline{position:relative;margin-top:clamp(16px,2.4vw,26px);--rail:clamp(58px,8vw,118px)}
+.timeline::before{content:"";position:absolute;left:var(--rail);top:10px;bottom:10px;width:1px;background:rgba(255,255,255,.2)}
+.tl-item{position:relative;display:grid;grid-template-columns:var(--rail) 1fr;gap:clamp(18px,3vw,40px);padding:clamp(14px,1.9vw,22px) 0;border-bottom:1px solid rgba(255,255,255,.12);scroll-margin-top:182px}
+.tl-item:last-child{border-bottom:0}
+.tl-date{text-align:right;font-family:var(--f-display);font-size:clamp(1.05rem,1.7vw,1.55rem);line-height:1;letter-spacing:-.02em;padding-top:3px}
+.tl-date span{display:block;font-family:var(--f-label);font-size:10px;letter-spacing:.26em;opacity:.45;margin-top:8px;font-weight:400}
+.tl-dot{position:absolute;left:calc(var(--rail) - 4px);top:clamp(20px,2.6vw,28px);width:9px;height:9px;border-radius:50%;background:var(--klein-lit);box-shadow:0 0 0 4px rgba(43,87,214,.16);transition:box-shadow .3s ease,background .3s ease}
+.tl-item.open .tl-dot,.tl-item:hover .tl-dot{box-shadow:0 0 0 5px rgba(43,87,214,.3);background:#fff}
+.tl-body{padding-left:clamp(4px,1.2vw,14px);max-width:820px}
+.tl-meta{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.tl-cat{font-family:var(--f-label);font-size:10.5px;letter-spacing:.22em;padding:4px 9px;background:var(--klein);color:#fff;text-transform:uppercase;white-space:nowrap}
+.tl-cat--vlog{background:#fff;color:var(--ink)}
+.tl-cat--bts{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.45)}
+.tl-cat--photo{background:rgba(255,255,255,.16);color:#fff}
+.tl-link{margin-left:auto;font-family:var(--f-label);font-size:11px;letter-spacing:.18em;opacity:.62;border-bottom:1px solid rgba(255,255,255,.32);padding-bottom:2px;transition:.25s ease}
+.tl-link:hover{opacity:1;color:#fff;border-color:var(--klein-lit)}
+.tl-head{display:flex;align-items:baseline;gap:14px;margin-top:9px;flex-wrap:wrap}
+.tl-title{margin:0;font-size:clamp(1rem,1.75vw,1.4rem);font-weight:900;letter-spacing:-.02em;line-height:1.25}
+.tl-toggle{
+  margin-left:auto;display:inline-flex;align-items:center;gap:7px;background:transparent;
+  border:1px solid rgba(255,255,255,.24);color:#fff;font-family:var(--f-han);font-size:11px;
+  letter-spacing:.06em;padding:5px 10px;cursor:pointer;transition:.25s ease;white-space:nowrap;
+}
+.tl-toggle:hover{border-color:#fff;background:rgba(255,255,255,.06)}
+.tl-toggle i{font-style:normal;font-family:var(--f-label);font-size:12px;transition:transform .35s ease;display:inline-block}
+.tl-item.open .tl-toggle i{transform:rotate(180deg)}
+.tl-fold{display:grid;grid-template-rows:0fr;transition:grid-template-rows .55s cubic-bezier(.2,.8,.2,1)}
+.tl-item.open .tl-fold{grid-template-rows:1fr}
+.tl-fold>div{overflow:hidden;min-height:0}
+.tl-desc{margin:10px 0 0;font-size:12.5px;font-weight:300;line-height:1.85;opacity:.58;max-width:56ch}
+.tl-shots{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.tl-shots img{
+  flex:1 1 240px;min-width:0;max-width:420px;width:100%;
+  filter:grayscale(1) contrast(1.1);transition:filter .45s ease;cursor:zoom-in;
+}
+.tl-shots img:hover{filter:none}
+/* 快速跳转 */
+.tl-jump{
+  position:sticky;top:58px;z-index:600;
+  display:flex;align-items:center;gap:8px;flex-wrap:nowrap;overflow-x:auto;
+  margin-top:clamp(16px,2.4vw,26px);padding:10px 0;
+  background:linear-gradient(180deg,rgba(6,7,12,.94),rgba(6,7,12,.78));
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(255,255,255,.14);
+  scrollbar-width:none;
+}
+.tl-jump::-webkit-scrollbar{display:none}
+.tl-jump__label{font-family:var(--f-label);font-size:10.5px;letter-spacing:.24em;opacity:.5;padding-right:6px;white-space:nowrap}
+.tl-jump a{
+  font-family:var(--f-label);font-size:12px;letter-spacing:.12em;white-space:nowrap;
+  padding:6px 11px;border:1px solid rgba(255,255,255,.22);opacity:.7;transition:.22s ease;
+}
+.tl-jump a:hover,.tl-jump a.on{background:var(--klein);border-color:var(--klein);color:#fff;opacity:1}
+/* 筛选 + 跳转：合并成一条吸顶工具条 */
+.tl-tools{
+  position:sticky;top:58px;z-index:600;
+  margin-top:clamp(16px,2.4vw,26px);padding:8px 0 0;
+  background:linear-gradient(180deg,rgba(6,7,12,.95),rgba(6,7,12,.8));
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(255,255,255,.14);
+}
+.tl-tools .tl-jump{
+  position:static;top:auto;margin:0;padding:6px 0 8px;
+  border-bottom:0;background:none;
+  -webkit-backdrop-filter:none;backdrop-filter:none;
+}
+.tl-filter{display:flex;align-items:center;gap:7px;overflow-x:auto;padding:2px 0 5px;scrollbar-width:none}
+.tl-filter::-webkit-scrollbar{display:none}
+.tl-filter__label{font-family:var(--f-label);font-size:10.5px;letter-spacing:.24em;opacity:.5;white-space:nowrap;padding-right:4px}
+.tl-fbtn{
+  font-family:var(--f-label);font-size:11.5px;letter-spacing:.12em;white-space:nowrap;
+  padding:5px 10px;border:1px solid rgba(255,255,255,.22);background:none;color:inherit;
+  opacity:.7;cursor:pointer;transition:opacity .2s ease,background .2s ease,color .2s ease,border-color .2s ease;
+}
+.tl-fbtn:hover{opacity:1;border-color:rgba(255,255,255,.55)}
+.tl-fbtn.is-on{background:#fff;color:var(--ink);border-color:#fff;opacity:1}
+.tl-fcount{margin-left:auto;padding-left:12px;font-family:var(--f-label);font-size:10.5px;letter-spacing:.16em;opacity:.45;white-space:nowrap}
+@media (max-width:760px){
+  .timeline{--rail:50px}
+  .tl-item{grid-template-columns:50px 1fr;gap:14px}
+  .tl-dot{left:46px}
+  .tl-date{font-size:1rem}
+  .tl-link{margin-left:0}
+  .tl-head{display:block}
+  .tl-toggle{margin-left:0;margin-top:9px}
+  .tl-shots img{flex:1 1 100%;max-width:100%}
+  .tl-item{scroll-margin-top:200px}
+}
+
+/* ===== 页脚 ===== */
+.foot{background:var(--klein);color:#fff;padding:clamp(40px,6vw,80px) 0 28px;position:relative;overflow:hidden}
+.foot__big{
+  font-family:var(--f-han);font-weight:900;font-size:clamp(3.4rem,15vw,13rem);line-height:.8;letter-spacing:-.07em;
+  margin:0;opacity:.96;
+}
+.foot__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,3vw,40px);margin-top:clamp(26px,4vw,44px);padding-top:22px;border-top:1px solid rgba(255,255,255,.4)}
+.foot__grid h4{margin:0 0 10px;font-family:var(--f-label);font-size:11px;letter-spacing:.24em;opacity:.7}
+.foot__grid p,.foot__grid a{margin:0 0 6px;font-size:12.5px;line-height:1.85;font-weight:300;opacity:.85;display:block}
+.foot__grid a:hover{opacity:1;text-decoration:underline}
+.foot__bar{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:clamp(26px,4vw,42px);font-family:var(--f-label);font-size:10.5px;letter-spacing:.22em;opacity:.7}
+.foot .barcode{width:190px;opacity:.9}
+.totop{
+  display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,255,255,.55);
+  padding:8px 14px;font-family:var(--f-label);font-size:11px;letter-spacing:.2em;transition:.25s ease;
+}
+.totop:hover{background:#fff;color:var(--klein)}
+
+/* ===== 灯箱 ===== */
+.lb{
+  position:fixed;inset:0;z-index:9999;background:rgba(2,4,12,.94);
+  display:none;align-items:center;justify-content:center;padding:clamp(14px,4vw,60px);
+  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+}
+.lb.open{display:flex}
+.lb img{max-width:min(100%,1080px);max-height:82vh;object-fit:contain;border:1px solid rgba(255,255,255,.2)}
+.lb__cap{
+  position:absolute;left:0;right:0;bottom:clamp(16px,4vw,40px);text-align:center;
+  font-family:var(--f-label);font-size:12px;letter-spacing:.24em;opacity:.8;
+}
+.lb__x{
+  position:absolute;top:18px;right:20px;width:42px;height:42px;border:1px solid rgba(255,255,255,.5);
+  background:transparent;color:#fff;font-size:18px;cursor:pointer;font-family:var(--f-label);
+}
+.lb__x:hover{background:#fff;color:#000}
+
+/* ===== 入场动画 ===== */
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+/* ===== 响应式 ===== */
+@media (max-width:1080px){
+  .hero__grid{grid-template-columns:1fr}
+  .collage{order:3;max-width:620px;margin:0 auto;width:100%}
+  .hero__foot{order:4}
+  .duo-cards{order:2;flex-direction:row;flex-wrap:wrap;padding-top:24px}
+  .pcard{flex:1 1 260px}
+  .pcard:nth-child(2){margin-left:0}
+  .dossier__grid,.works__grid{grid-template-columns:1fr}
+  .works__side{position:static;display:flex;margin-top:18px}
+  .preview__img,.preview__cap{display:none}
+  .preview__now{padding:12px 2px 14px;border-top:0}
+  .player{border:1px solid rgba(255,255,255,.18)}
+  .mag__grid{grid-template-columns:repeat(2,1fr)}
+  .sgrid{grid-template-columns:repeat(2,1fr)}
+  .stubs{grid-template-columns:1fr}
+  .masonry{grid-template-columns:repeat(2,1fr)}
+  .foot__grid{grid-template-columns:1fr 1fr}
+  .nav__links a i{display:none}
+}
+@media (max-width:760px){
+  .nav__in{height:52px}
+  .nav__links{gap:12px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+  .nav__links::-webkit-scrollbar{display:none}
+  .nav__links a{font-size:13px;letter-spacing:.1em;white-space:nowrap}
+  .nav__logo{font-size:16px}
+  .nav__logo b{display:none}
+  .hero__title h1{font-size:clamp(4rem,22vw,7rem)}
+  .hero__title .latin{display:none}
+  .collage__a{width:72%}
+  .collage__b{width:62%;top:16%}
+  .label-chip{font-size:10px;letter-spacing:.12em;padding:4px 6px}
+  .wrow{grid-template-columns:30px minmax(0,1fr) 58px 20px;gap:8px}
+  .wrow__r,.wrow__o{display:none}
+  .biz__grid{grid-template-columns:1fr}
+  .case--wide{grid-column:span 1}
+  .stub{grid-template-columns:1fr}
+  .stub__img{min-height:190px}
+  .stub::before{display:none}
+  .masonry{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot__grid{grid-template-columns:1fr}
+  .duo-cards{flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important}
+  .reveal{opacity:1;transform:none}
+}
+/* ===== 图片交互：鼠标悬停或点击，恢复原本彩色 ===== */
+.duo img,.bw img,.stub__img img,.preview__img img,.scard__bg{transition:filter .45s ease,transform .9s ease}
+.cover__img img{transition:transform 1s ease,filter .45s ease}
+.case__img img{transition:transform 1.1s ease,filter .45s ease}
+.mitem img{transition:transform .9s cubic-bezier(.2,.8,.2,1),opacity .3s,filter .45s ease}
+.duo:hover img,
+.bw:hover img,
+.preview:hover .preview__img img,
+.scard:hover .scard__bg,
+.cover:hover .cover__img img,
+.case:hover .case__img img,
+.stub:hover .stub__img img,
+.mitem:hover img,
+img.colorized{filter:none;mix-blend-mode:normal}
+/* ===== 固定背景：双人剪影（羽化 + 固定定位 + 蓝色薄纱） ===== */
+.hero,.works,.biz,.media{
+  background-repeat:no-repeat;
+  background-attachment:scroll,fixed;
+  background-position:center center,right 3vw bottom -6vh;
+  background-size:100% 100%,auto 92vh;
+}
+.hero{
+  background-color:var(--klein);
+  background-image:
+    linear-gradient(180deg,rgba(0,47,167,.40) 0%,rgba(0,47,167,.62) 60%,rgba(0,47,167,.94) 100%),
+    url("assets/duo-walk-ghost.png");
+}
+.works,.media{
+  background-color:var(--ink);
+  background-image:
+    linear-gradient(180deg,rgba(6,7,12,.24) 0%,rgba(6,7,12,.50) 60%,rgba(6,7,12,.94) 100%),
+    url("assets/duo-walk-ghost.png");
+}
+.biz{
+  background-color:var(--klein-deep);
+  background-image:
+    linear-gradient(180deg,rgba(0,20,77,.30) 0%,rgba(0,20,77,.56) 60%,rgba(0,20,77,.95) 100%),
+    url("assets/duo-walk-ghost.png");
+}
+@media (max-width:860px){
+  .hero,.works,.biz,.media{background-attachment:scroll;background-size:cover}
+  .hero{background-image:linear-gradient(180deg,rgba(0,47,167,.34),rgba(0,47,167,.2) 45%,rgba(0,47,167,.96))}
+  .works,.media,.biz{background-image:none}
+}
+</style>
+</head>
+<body>
+<div class="grain"></div>
+
+<!-- ===== 顶部信息条 ===== -->
+<div class="topline">
+  <div class="track">
+    <span>XING ZHANGLI — FAN ARCHIVE — ISSUE DEC.31 / 2026 WINTER — KLEIN BLUE EDITION — 非官方粉丝向资料整理，图片与作品信息版权归原权利方所有，请勿二改商用 — 双人档案持续更新中 —</span>
+    <span>XING ZHANGLI — FAN ARCHIVE — ISSUE DEC.31 / 2026 WINTER — KLEIN BLUE EDITION — 非官方粉丝向资料整理，图片与作品信息版权归原权利方所有，请勿二改商用 — 双人档案持续更新中 —</span>
+  </div>
+</div>
+
+<!-- ===== 导航 ===== -->
+<header class="nav" id="nav">
+  <div class="wrap nav__in">
+    <div class="nav__logo">幸章力<b>ISSUE DEC.31</b></div>
+    <nav class="nav__links" id="navlinks">
+      <a href="#home" class="on">Home<i>首页</i></a>
+      <a href="#works">Works<i>作品</i></a>
+      <a href="#magazine">Magazine<i>杂志</i></a>
+      <a href="#business">Business<i>商务</i></a>
+      <a href="#live">Offline<i>线下活动</i></a>
+      <a href="#media">Archive<i>物料</i></a>
+    </nav>
+    <div class="nav__prog" id="prog"></div>
+  </div>
+</header>
+
+<main>
+<!-- ===== HERO ===== -->
+<section id="home" class="hero">
+  <div class="wrap">
+    <div class="hero__grid">
+      <div class="hero__top">
+        <div class="eyebrow">修伯双人档案 — Dec . 2026  </div>
+        <div class="hero__code">
+          <div class="barcode"></div>
+          <small>FAN ARCHIVE / xb99 20261221</small>
+        </div>
+      </div>
+
+      <div class="hero__title">
+        <h1><span>幸</span><span>章</span><span>力</span></h1>
+        <div class="latin">XING ZHANG LI</div>
+      </div>
+
+      <div class="hero__sub">
+        <b>双人安利站</b>
+        <span>·</span>
+        <span>XINGZHANGLI</span>
+        <span>·</span>
+        <span>长路的尽头是鲜花</span>
+        <span>·</span>
+        <span>EST. 2026</span>
+        <span>·</span>
+        <span>by 修伯_Online</span>
+      </div>
+
+      <div class="collage">
+        <div class="collage__a" data-depth="1">
+          <div class="frame-line"></div>
+          <div class="photo duo">
+            <img src="assets/xing-portrait.jpg" alt="幸卓辉肖像">
+          </div>
+          <div class="label-chip" style="left:10px;top:10px">MATTHEW HAN / 幸卓辉</div>
+        </div>
+        <div class="collage__b" data-depth="1.6">
+          <div class="frame-line"></div>
+          <div class="photo duo">
+            <img src="assets/zhang-whitesuit.jpg" alt="章明伯肖像">
+          </div>
+          <div class="label-chip" style="right:8px;bottom:10px;transform:rotate(2deg)">MINGBO ZHANG / 章明伯</div>
+        </div>
+        <div class="collage__note">
+          “一个把镜头感带进戏里，一个把骨相练进角色里。”<br>2026 年，他们的名字被同一部剧、同一首歌、同一块蓝色背景连在一起。
+        </div>
+      </div>
+
+      <div class="duo-cards">
+        <article class="pcard">
+          <div class="pcard__row">
+            <h3>幸卓辉<em>MATTHEW HAN</em></h3>
+            <span class="pcard__tag">ACTOR · MODEL</span>
+          </div>
+          <dl>
+            <dt>身高</dt><dd>183cm</dd>
+            <dt>生日</dt><dd>12 月 10 日 · 射手座</dd>
+            <dt>语言</dt><dd>粤语 / 英语 / 普通话</dd>
+            <dt>履历</dt><dd>毕业于香港科技大学，</dd>
+            <dt>社媒</dt><dd>微 博  :  幸卓輝Matthewhan<br>抖  音  :  幸卓輝<br>小红书  : 幸卓輝<br>I G  : matthewthehan</dd>
+          </dl>
+        </article>
+        <article class="pcard">
+          <div class="pcard__row">
+            <h3>章明伯<em>MINGBO ZHANG</em></h3>
+            <span class="pcard__tag">ACTOR</span>
+          </div>
+          <dl>
+            <dt>身高</dt><dd>186cm</dd>
+            <dt>生日</dt><dd>7 月 5 日 · 巨蟹座</dd>
+            <dt>语言</dt><dd>普通话 / 英语</dd>
+            <dt>履历</dt><dd>Pace University，xxxxxxx</dd>
+            <dt>社媒</dt><dd>微 博  : 章明伯<br>抖  音 : 章明伯<br>小红书 : 章明伯<br>IG : mingbozhang619</dd>
+          </dl>
+        </article>
+      </div>
+
+      <div class="hero__foot">
+        <div class="scroll-hint"><i></i>SCROLL TO EXPLORE</div>
+        <div>作品 / 杂志 / 商务 / 线下活动 / 物料 </div>
+        <div>© 修伯_Online</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 跑马灯 ===== -->
+<div class="ticker">
+  <div class="ticker__track">
+    <span>交叉线  <em>◆</em>  淤青  <em>◆</em>  初三的六一儿童节  <em>◆</em>  追沙  <em>◆</em>  歧  <em>◆</em>  星星都亮了  <em>◆</em>  和你有关这一生  <em>◆</em></span>
+    <span>交叉线  <em>◆</em>  淤青  <em>◆</em>  初三的六一儿童节  <em>◆</em>  追沙  <em>◆</em>  歧  <em>◆</em>  星星都亮了  <em>◆</em>  和你有关这一生  <em>◆</em></span>
+  </div>
+</div>
+
+<!-- ===== 双人档案 ===== -->
+<section class="dossier" id="dossier">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2 class="sec-title">About<small>双人档案</small></h2>
+      <div class="sec-num">/ 00 — DOSSIER</div>
+    </div>
+
+    <div class="dossier__grid">
+      <div class="reveal">
+        <p class="statement">两条本该平行的线，<br>在 <u>2026 年</u> 拐了个弯。</p>
+        <p class="body-copy"><b>幸卓辉</b>是巴拉巴拉巴拉。</p>
+        <p class="body-copy"><b>章明伯</b>是巴拉巴拉巴拉。</p>
+        <p class="body-copy">2025 年 10 月 31 日，巴拉巴拉巴拉。</p>
+
+        <div class="stats">
+          <div class="stat"><b>02</b><span>合作剧集</span></div>  <!-- ===== <span style="font-size:.5em">+</span> ===== -->
+          <div class="stat"><b>06</b><span>单曲</span></div>
+          <div class="stat"><b>05</b><span>见面会</span></div>
+          <div class="stat"><b>03</b><span>杂志</span></div>
+        </div>
+      </div>
+
+      <div class="dossier__media reveal">
+        <div class="stamp">FAN<br>ARCHIVE<br>2026</div>
+        <div class="photo bw">
+          <img src="assets/duo-wall.jpg" alt="幸卓辉与章明伯同框">
+        </div>
+        <div class="cap"><span>XIUBO / </span><span>  </span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 作品 ===== -->
+<section class="works" id="works">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2 class="sec-title">Works<small>作品</small></h2>
+      <div class="sec-num">/ 01 — SINGLE · FILM</div>
+    </div>
+    <div class="films__head">
+      <h3>SINGLE </h3><!--&amp; MV-->
+       <span>双人 / 双单曲</span>
+      </div>
+    <div class="works__grid">
+      <div class="reveal">
+        <div class="wtable" id="wtable">
+          <div class="wrow" data-img="城single-zs.png" data-track="追沙" data-audio="music/zs.mp3">
+            <span class="wrow__no">01</span><span class="wrow__t"><i>追沙</i><a class="wrow__go" href="https://c6.y.qq.com/base/fcgi-bin/u?__=byidDFQ1UxqH" target="_blank" rel="noopener" aria-label="追沙 微博" title="去微博看">&#8599;</a></span><span class="wrow__r">我追着会消失的沙</span><span class="wrow__y">2026.03</span><span class="wrow__o">幸卓辉/章明伯</span><span class="wrow__p" aria-hidden="true"><b></b><b></b><b></b></span>
+          </div>
+          <div class="wrow" data-img="pics/single-qi.png" data-track="歧" data-audio="music/qi.mp3">
+            <span class="wrow__no">02</span><span class="wrow__t"><i>歧</i><a class="wrow__go" href="https://c6.y.qq.com/base/fcgi-bin/u?__=09raw6Q1Um4N" target="_blank" rel="noopener" aria-label="歧 微博" title="去微博看">&#8599;</a></span><span class="wrow__r">能同渡万里</span><span class="wrow__y">2026.03</span><span class="wrow__o">幸卓辉/章明伯</span><span class="wrow__p" aria-hidden="true"><b></b><b></b><b></b></span>
+          </div>
+          <div class="wrow" data-img="pics/single-jcx.png" data-track="交叉线" data-audio="music/jcx.mp3">
+            <span class="wrow__no">03</span><span class="wrow__t"><i>交叉线</i><a class="wrow__go" href="https://c6.y.qq.com/base/fcgi-bin/u?__=4ZQI9KQ1UOQG" target="_blank" rel="noopener" aria-label="交叉线 微博" title="去微博看">&#8599;</a></span><span class="wrow__r">全宇宙有两个点</span><span class="wrow__y">2026.06</span><span class="wrow__o">幸卓辉</span><span class="wrow__p" aria-hidden="true"><b></b><b></b><b></b></span>
+          </div>
+          <div class="wrow" data-img="pics/single-yq.png" data-track="淤青" data-audio="music/yq.mp3">
+            <span class="wrow__no">04</span><span class="wrow__t"><i>淤青</i><a class="wrow__go" href=" https://c6.y.qq.com/base/fcgi-bin/u?__=TOb8K6Q1UPpI" target="_blank" rel="noopener" aria-label="淤青 微博" title="去微博看">&#8599;</a></span><span class="wrow__r">淤青散不尽在梦境里</span><span class="wrow__y">2026.06</span><span class="wrow__o">章明伯</span><span class="wrow__p" aria-hidden="true"><b></b><b></b><b></b></span>
+          </div>
+          <div class="wrow" data-img="pics/single-xxdll.png" data-track="星星都亮了" data-audio="music/xxdll.mp3">
+            <span class="wrow__no">05</span><span class="wrow__t"><i>星星都亮了</i><a class="wrow__go" href="https://qishui.douyin.com/s/i46NA9uv/" target="_blank" rel="noopener" aria-label="星星都亮了 微博" title="去微博看">&#8599;</a></span><span class="wrow__r">漫步和奔跑都可以到达</span><span class="wrow__y">2026.09</span><span class="wrow__o">幸卓辉/章明伯</span><span class="wrow__p" aria-hidden="true"><b></b><b></b><b></b></span>
+          </div>
+          <div class="wrow" data-img="pics/single-hnygzys.png" data-track="和你有关这一生" data-audio="music/hnygzys.mp3">
+            <span class="wrow__no">06</span><span class="wrow__t"><i>和你有关这一生</i><a class="wrow__go" href="https://163cn.tv/bnOYz7AIn" target="_blank" rel="noopener" aria-label="和你有关这一生 微博" title="去微博看">&#8599;</a></span><span class="wrow__r">愿我们坦荡并肩共此程</span><span class="wrow__y">2026.10</span><span class="wrow__o">幸卓辉/章明伯</span><span class="wrow__p" aria-hidden="true"><b></b><b></b><b></b></span>
+          </div>
+        </div>
+      </div>
+
+      <aside class="works__side reveal">
+        <div class="preview">
+          <div class="preview__img">
+            <img id="pimg" src="pics/single-zs.png" alt="作品预览">
+            <span class="preview__tag" id="ptag">STILL / 追沙</span>
+          </div>
+          <div class="preview__now">
+            <span class="no" id="pno">CASE 01 — 幸卓辉/章明伯</span>
+            <h3 id="ptitle">追沙</h3>
+            <p id="pmeta">我追着会消失的沙 · 2026.03</p>
+          </div>
+          <div class="player" id="player">
+            <button class="player__btn" id="pbtn" type="button" aria-label="播放或暂停"><span id="picon">▶</span></button>
+            <div class="player__main">
+              <div class="player__row"><span id="ptrack">01 追沙 — 幸卓辉/章明伯</span><span id="ptime">00:00 / 00:00</span></div>
+              <div class="player__bar" id="pbar"><i id="pfill"></i></div>
+            </div>
+            <span class="player__tag">DEMO</span>
+          </div>
+          <div class="preview__cap"><span>点列表播放 · HOVER 切换</span><span>STILL</span></div>
+        </div>
+        <audio id="paudio" preload="metadata"></audio>
+      </aside>
+    </div>
+
+    <p class="works__note">持续更新中 · 列表音频为仅供试听，点击链接可跳转至音源平台</p>
+
+
+    <!-- 单曲 -->
+    <div class="singles reveal">
+      <div class="singles__head">
+        <h3>film </h3><!--&amp; MV-->
+        <span>双人</span>
+      </div>
+      <div class="sgrid">
+        <div class="scard">
+          <img class="scard__bg" src="assets/zhang-yuqing.jpg" alt="谢家华">
+          <div class="scard__top"><span>01 / FILM</span><span>2026.03.13</span></div>
+          <h4>初三的六一儿童节<em>幸卓辉 · 饰 谢家华</em></h4>
+          <div class="scard__bot"><span>可不可以请我进去坐一下</span><span> · </span></div>
+        </div>
+         <div class="scard">
+          <img class="scard__bg" src="assets/zhang-yuqing.jpg" alt="陆光明">
+          <div class="scard__top"><span>01 / FILM</span><span>2026.03.13</span></div>
+          <h4>初三的六一儿童节<em>章明伯 · 饰 陆光明</em></h4>
+          <div class="scard__bot"><span>我来和你兑现礼物了</span><span> · </span></div>
+        </div>
+      </div>
+
+     <!--    <div class="slist">
+        <span class="chip">风的形状 · 岑宁儿</span>
+        <span class="chip">密切接触者 · 云浩影</span>
+        <span class="chip">最后一间唱片铺 · Dear Jane</span>
+        <span class="chip">灰够 · 何雁诗</span>
+        <span class="chip">偷东西的女孩 · 许靖韵</span>
+        <span class="chip">半 · Jeremy@MIRROR</span>
+        <span class="chip">零分 · 曾若华</span>
+        <span class="chip">BUOC QUA NHAU · Vũ</span>
+        <span class="chip">Sawasdee · 泰国站现场</span>
+      </div> -->
+      <p class="works__note">未完待续...</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 杂志 ===== -->
+<section class="mag" id="magazine">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2 class="sec-title">Magazine<small>杂志</small></h2>
+      <div class="sec-num">/ 02 — EDITORIAL</div>
+    </div>
+
+    <div class="mag__groups">
+
+      <section class="mgroup" data-n="3">
+        <div class="mgroup__head">
+          <h3 class="mgroup__name">男人风尚  ·  DEC.26</h3>
+          <span class="mgroup__meta">幸卓辉章明伯 · 3 SHOTS</span>
+        </div>
+        <div class="mgroup__deck">
+          <button class="mshot on" type="button">
+            <img src="pics/nanren1.jpg" alt="男人风尚 01">
+            <span class="mshot__no">NO.01</span>
+            <span class="mshot__mast">男人风尚</span>
+            <span class="mshot__cap"><span>NO.01 / </span><span>MY STYLE,MY TRUTH</span></span>
+          </button>
+          <button class="mshot" type="button">
+            <img src="pics/nanren2.jpg" alt="男人风尚 02">
+            <span class="mshot__no">NO.02</span>
+            <span class="mshot__mast">男人风尚</span>
+            <span class="mshot__cap"><span>NO.02 / </span><span>MY STYLE,MY TRUTH</span></span>
+          </button>
+          <button class="mshot" type="button">
+            <img src="pics/nanren3.jpg" alt="男人风尚 03">
+            <span class="mshot__no">NO.03</span>
+            <span class="mshot__mast">男人风尚</span>
+            <span class="mshot__cap"><span>NO.03 / </span><span>MY STYLE,MY TRUTH</span></span>
+          </button>
+        </div>
+      </section>
+
+      <section class="mgroup" data-n="3">
+        <div class="mgroup__head">
+          <h3 class="mgroup__name">madame FIGARO PARK  ·  jul.26</h3>
+          <span class="mgroup__meta">幸卓辉章明伯 · 3 SHOTS</span>
+        </div>
+        <div class="mgroup__deck">
+          <button class="mshot on" type="button">
+            <img src="pics/figaro1.jpg" alt="madame FIGARO PARK 01">
+            <span class="mshot__no">NO.01</span>
+            <span class="mshot__mast">madame FIGARO PARK</span>
+            <span class="mshot__cap"><span>NO.01 / </span><span>夏日辉章</span></span>
+          </button>
+          <button class="mshot" type="button">
+            <img src="pics/figaro2.jpg" alt="madame FIGARO PARK 02">
+            <span class="mshot__no">NO.02</span>
+            <span class="mshot__mast">madame FIGARO PARK</span>
+            <span class="mshot__cap"><span>NO.02 / </span><span>夏日辉章</span></span>
+          </button>
+          <button class="mshot" type="button">
+            <img src="pics/figaro3.jpg" alt="madame FIGARO PARK 03">
+            <span class="mshot__no">NO.03</span>
+            <span class="mshot__mast">madame FIGARO PARK</span>
+            <span class="mshot__cap"><span>NO.03 / </span><span>夏日辉章</span></span>
+          </button>                    
+        </div>
+      </section>
+
+      <section class="mgroup" data-n="3">
+        <div class="mgroup__head">
+          <h3 class="mgroup__name">ARENA  ·  jun.26</h3>
+          <span class="mgroup__meta">幸卓辉章明伯 · 3 SHOTS</span>
+        </div>
+        <div class="mgroup__deck">
+          <button class="mshot on" type="button">
+            <img src="pics/arena1.jpg" alt="ARENA 01">
+            <span class="mshot__no">NO.01</span>
+            <span class="mshot__mast">ARENA</span>
+            <span class="mshot__cap"><span>NO.01 / </span><span>TOWARD EACH OTHER</span></span>
+          </button>
+          <button class="mshot" type="button">
+            <img src="pics/arena2.jpg" alt="ARENA 02">
+            <span class="mshot__no">NO.02</span>
+            <span class="mshot__mast">ARENA</span>
+            <span class="mshot__cap"><span>NO.02 / </span><span>TOWARD EACH OTHER</span></span>
+          </button>
+          <button class="mshot" type="button">
+            <img src="pics/arena3.jpg" alt="ARENA 03">
+            <span class="mshot__no">NO.03</span>
+            <span class="mshot__mast">ARENA</span>
+            <span class="mshot__cap"><span>NO.03 / </span><span>TOWARD EACH OTHER</span></span>
+          </button>
+        </div>
+      </section>
+    </div>
+
+    <p class="mag__note">仅展示杂志封面。</p>
+
+    <div class="mag__credits">
+      <div class="credit reveal">
+        <h4>幸卓辉 / MATTHEW HAN</h4>
+        <p> </p>
+      </div>
+      <div class="credit reveal">
+        <h4>章明伯 / MINGBO ZHANG</h4>
+        <p> </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 商务 ===== -->
+<section class="biz" id="business">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2 class="sec-title">Business<small>商务</small></h2>
+      <div class="sec-num">/ 03 — BRAND &amp; CAMPAIGN</div>
+    </div>
+
+    <div class="biz__brands">
+      <div class="bmarq bmarq--l">
+        <div class="bmarq__track">
+          <span>AHC <i>◆</i> THEWHOO <i>◆</i> 蒂姆斯 <i>◆</i> ROYE <i>◆</i> FANCI <i>◆</i> 美肤宝 <i>◆</i> leecn  <i>◆</i> kato <i>◆</i></span>
+          <span>AHC <i>◆</i> THEWHOO <i>◆</i> 蒂姆斯 <i>◆</i> ROYE <i>◆</i> FANCI <i>◆</i> 美肤宝 <i>◆</i> leecn  <i>◆</i> kato <i>◆</i></span>
+        </div>
+      </div>
+      <div class="bmarq bmarq--r">
+        <div class="bmarq__track">
+          <span>AHC <i>◆</i> THEWHOO <i>◆</i> 蒂姆斯 <i>◆</i> ROYE <i>◆</i> FANCI <i>◆</i> 美肤宝 <i>◆</i> leecn  <i>◆</i> kato <i>◆</i></span>
+          <span>AHC <i>◆</i> THEWHOO <i>◆</i> 蒂姆斯 <i>◆</i> ROYE <i>◆</i> FANCI <i>◆</i> 美肤宝 <i>◆</i> leecn  <i>◆</i> kato <i>◆</i></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="biz__grid">
+       <article class="case reveal">
+        <div class="case__img"><img src="assets/duo-cream.jpg" alt="双人品牌挚友企划"></div>
+        <div class="case__body">
+          <h3>AHC · 专研护肤品牌挚友</h3>
+          <p>xxxxxxxxxxxxxxxxxxx</p>
+          <div class="case__tag"><span>ahc · 双人</span><span>NOV.2026</span></div>
+        </div>
+      </article>
+
+      <article class="case reveal">
+        <div class="case__img"><img src="assets/duo-cream.jpg" alt="双人品牌挚友企划"></div>
+        <div class="case__body">
+          <h3>THEWHOO · 品牌挚友</h3>
+          <p>xxxxxxxxxxxxxxxxxxx</p>
+          <div class="case__tag"><span>theWHOO · 双人</span><span>NOV.2026</span></div>
+        </div>
+      </article>
+
+      <article class="case reveal">
+        <div class="case__img"><img src="assets/zhang-dior.jpg" alt="迪奥巴黎男装秀"></div>
+        <div class="case__body">
+          <h3>蒂姆森 · 品牌大使</h3>
+          <p>xxxxxxxxxxxxxxxxxxx</p>
+          <div class="case__tag"><span>蒂姆森 · 双人</span><span>sep.2026</span></div>
+        </div>
+      </article>
+
+      <article class="case reveal"> <!-- ===== case case--wide reveal-----加宽 ===== -->
+        <div class="case__img"><img src="assets/xing-street.jpg" alt="平面与短片广告"></div>
+        <div class="case__body">
+          <h3>Roye · 青春代言人</h3>
+          <p>xxxxxxxxxxxxxxxxxxxxxxx</p>
+          <div class="case__tag"><span>roye · 双人</span><span>AUG.2026</span></div>
+        </div>
+      </article>
+
+      <article class="case reveal"> <!-- ===== case case--wide reveal-----加宽 ===== -->
+        <div class="case__img"><img src="assets/xing-street.jpg" alt="平面与短片广告"></div>
+        <div class="case__body">
+          <h3>FANCI · 品牌大使</h3>
+          <p>xxxxxxxxxxxxxxxxxxxxxx</p>
+          <div class="case__tag"><span>FANCI · 双人</span><span>JUL.2026</span></div>
+        </div>
+      </article>
+
+      <article class="case reveal"> <!-- ===== case case--wide reveal-----加宽 ===== -->
+        <div class="case__img"><img src="assets/xing-street.jpg" alt="平面与短片广告"></div>
+        <div class="case__body">
+          <h3>美肤宝 · 防晒品牌大使</h3>
+          <p>xxxxxxxxxxxxxxxxxxxxx</p>
+          <div class="case__tag"><span>美肤宝 · 双人</span><span>jun.2026</span></div>
+        </div>
+      </article>
+
+      <article class="case reveal"> <!-- ===== case case--wide reveal-----加宽 ===== -->
+        <div class="case__img"><img src="assets/xing-street.jpg" alt="平面与短片广告"></div>
+        <div class="case__body">
+          <h3>LEECN · 品牌挚友</h3>
+          <p>xxxxxxxxxxxxxxxxxxxx</p>
+          <div class="case__tag"><span>leecn · 双人</span><span>jun.2026</span></div>
+        </div>
+      </article>
+
+      <article class="case reveal"> <!-- ===== case case--wide reveal-----加宽 ===== -->
+        <div class="case__img"><img src="assets/xing-street.jpg" alt="平面与短片广告"></div>
+        <div class="case__body">
+          <h3>KATO · 品牌大使</h3>
+          <p>xxxxxxxxxxxxxxxxxxx</p>
+          <div class="case__tag"><span>kato · 双人</span><span>jun.2026</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 线下活动 ===== -->
+<section class="live" id="live">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2 class="sec-title">Offline<small>线下活动</small></h2>
+      <div class="sec-num">/ 04 — MEET &amp; STAGE</div>
+    </div>
+
+    <div class="stubs">
+      <article class="stub reveal">
+        <div class="stub__img"><img src="assets/duo-night.jpg" alt="香港见面会"></div>
+        <div class="stub__body">
+          <span class="stub__no">NO. 07</span>
+          <span class="stub__date">2026.12.06</span>
+          <h3>「幸逢此章」见面会 · 澳门</h3>
+          <p>恭祝你福寿与天齐</p>
+          <div class="stub__meta"><span>HONG KONG</span><span>ADMIT ONE</span></div>
+        </div>
+      </article>
+      
+      <article class="stub reveal">
+        <div class="stub__img"><img src="assets/duo-night.jpg" alt="香港见面会"></div>
+        <div class="stub__body">
+          <span class="stub__no">NO. 06</span>
+          <span class="stub__date">2026.09.13</span>
+          <h3>瑞丽伊人风尚美曜东方盛典 · 重庆</h3>
+          <p>幸卓辉 · 年度观众喜爱青年演员<br>章明伯 · 年度观众瞩目青年演员</p>
+          <div class="stub__meta"><span>HONG KONG</span><span>ADMIT ONE</span></div>
+        </div>
+      </article>
+
+      <article class="stub reveal">
+        <div class="stub__img"><img src="assets/duo-night.jpg" alt="香港见面会"></div>
+        <div class="stub__body">
+          <span class="stub__no">NO. 05</span>
+          <span class="stub__date">2026.09.13</span>
+          <h3>若也Roye线下见面会 · 广州</h3>
+          <p>中秋快乐。</p>
+          <div class="stub__meta"><span>HONG KONG</span><span>ADMIT ONE</span></div>
+        </div>
+      </article>
+
+      <article class="stub reveal">
+        <div class="stub__img"><img src="assets/duo-night.jpg" alt="香港见面会"></div>
+        <div class="stub__body">
+          <span class="stub__no">NO. 04</span>
+          <span class="stub__date">2026.09.13</span>
+          <h3>「幸運明華」见面会 · 香港</h3>
+          <p>香港。</p>
+          <div class="stub__meta"><span>HONG KONG</span><span>ADMIT ONE</span></div>
+        </div>
+      </article>
+
+      <article class="stub reveal">
+        <div class="stub__img"><img src="assets/duo-bkk.jpg" alt="曼谷见面会"></div>
+        <div class="stub__body">
+          <span class="stub__no">NO. 03</span>
+          <span class="stub__date">2026.08.15</span>
+          <h3>「幸運明華」见面会 · 曼谷</h3>
+          <p>泰国的风。</p>
+          <div class="stub__meta"><span>BANGKOK</span><span>ROW A / 09</span></div>
+        </div>
+      </article>
+
+      <article class="stub reveal">
+        <div class="stub__img"><img src="assets/duo-leather.jpg" alt="微博文化交流之夜泰国站"></div>
+        <div class="stub__body">
+          <span class="stub__no">NO. 02</span>
+          <span class="stub__date">2026.08.08</span>
+          <h3>微博文化交流之夜 · 曼谷</h3>
+          <p>《Sawasdee》与现场版《淤青》都在这一晚留下了存档。</p>
+          <div class="stub__meta"><span>BANGKOK · STAGE</span><span>ARCHIVE</span></div>
+        </div>
+      </article>
+
+      <article class="stub reveal">
+        <div class="stub__img"><img src="assets/duo-wall.jpg" alt="粉丝见面会"></div>
+        <div class="stub__body">
+          <span class="stub__no">NO. 01</span>
+          <span class="stub__date">2026.07.04-05</span>
+          <h3>「幸運明華」见面会 · 澳门</h3>
+          <p>伯伯生日快乐。<br>现场合唱《富士山下》《爱情转移》。</p>
+          <div class="stub__meta"><span>FAN MEETING</span><span>LIVE</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 物料 ===== -->
+<section class="media" id="media">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2 class="sec-title">Archive<small>物料</small></h2>
+      <div class="sec-num">/ 05 — LIVE · VLOG · BTS · PHOTO</div>
+    </div>
+
+    <div class="tl-tools">
+      <div class="tl-filter" id="tlfilter">
+        <span class="tl-filter__label">筛选 / FILTER</span>
+        <button class="tl-fbtn is-on" type="button" data-f="all">全部</button>
+        <button class="tl-fbtn" type="button" data-f="vlog">Vlog</button>
+        <button class="tl-fbtn" type="button" data-f="live">直播</button>
+        <button class="tl-fbtn" type="button" data-f="bts">花絮</button>
+        <button class="tl-fbtn" type="button" data-f="photo">日常 / 相片</button>
+        <span class="tl-fcount" id="tlfcount">09 / 09</span>
+      </div>
+
+      <div class="tl-jump" id="tljump">
+        <span class="tl-jump__label">跳转 / JUMP</span>
+        <a href="#tl-2612" data-tl="tl-2612">Dec.26</a>
+        <a href="#tl-2611" data-tl="tl-2611">Nov.26</a>
+        <a href="#tl-2610" data-tl="tl-2610">Oct.26</a>
+        <a href="#tl-2609" data-tl="tl-2609">Sep.26</a>
+        <a href="#tl-2608" data-tl="tl-2608">Aug.26</a>
+        <a href="#tl-2607" data-tl="tl-2607">Jul.26</a>
+        <a href="#tl-2606" data-tl="tl-2606">Jun.26</a>
+        <a href="#tl-2605" data-tl="tl-2605">May.26</a>
+        <a href="#tl-2604" data-tl="tl-2604">Apr.26</a>
+        <a href="#tl-2603" data-tl="tl-2603">Mar.26</a>
+      </div>
+    </div>
+
+    <div class="timeline" id="timeline">
+
+
+
+      <article class="tl-item" id="tl-2609">
+        <div class="tl-date">09.13<span>2026</span></div>
+        <span class="tl-dot"></span>
+        <div class="tl-body">
+          <div class="tl-meta">
+            <span class="tl-cat tl-cat--bts">花絮</span>
+            <a class="tl-link" href="https://weibo.com/8001976332/5298127590655982" target="_blank" rel="noopener">原帖 ↗</a>
+          </div>
+          <div class="tl-head">
+            <h3 class="tl-title">修伯共创Vlog：Happiness · 修修伯伯逛宜家啦</h3>
+            <button class="tl-toggle" type="button">展开<i>▾</i></button>
+          </div>
+          <div class="tl-fold"><div>
+            <p class="tl-desc">修修伯伯逛宜家</p>
+            <div class="tl-shots">
+              <img src="pics/宜家vlog-5.13.png" alt="vlog更新 5.13">
+            </div>
+          </div></div>
+        </div>
+      </article>
+
+      <article class="tl-item" id="tl-2605">
+        <div class="tl-date">05.13<span>2026</span></div>
+        <span class="tl-dot"></span>
+        <div class="tl-body">
+          <div class="tl-meta">
+            <span class="tl-cat">直播</span>
+            <a class="tl-link" href="https://weibo.com/8001976332/5298127590655982" target="_blank" rel="noopener">原帖 ↗</a>
+          </div>
+          <div class="tl-head">
+            <h3 class="tl-title">修伯共创Vlog：Happiness · 修修伯伯逛宜家啦</h3>
+            <button class="tl-toggle" type="button">展开<i>▾</i></button>
+          </div>
+          <div class="tl-fold"><div>
+            <p class="tl-desc">修修伯伯逛宜家</p>
+            <div class="tl-shots">
+              <img src="pics/宜家vlog-5.13.png" alt="vlog更新 5.13">
+            </div>
+          </div></div>
+        </div>
+      </article>
+
+      <article class="tl-item" id="tl-2605">
+        <div class="tl-date">05.13<span>2026</span></div>
+        <span class="tl-dot"></span>
+        <div class="tl-body">
+          <div class="tl-meta">
+            <span class="tl-cat tl-cat--vlog">Vlog</span>
+            <a class="tl-link" href="https://weibo.com/8001976332/5298127590655982" target="_blank" rel="noopener">原帖 ↗</a>
+          </div>
+          <div class="tl-head">
+            <h3 class="tl-title">修伯共创Vlog：Happiness · 修修伯伯逛宜家啦</h3>
+            <button class="tl-toggle" type="button">展开<i>▾</i></button>
+          </div>
+          <div class="tl-fold"><div>
+            <p class="tl-desc">修修伯伯逛宜家</p>
+            <div class="tl-shots">
+              <img src="pics/宜家vlog-5.13.png" alt="vlog更新 5.13">
+            </div>
+          </div></div>
+        </div>
+      </article>
+
+      <article class="tl-item" id="tl-2603">
+        <div class="tl-date">03.30<span>2026</span></div>
+        <span class="tl-dot"></span>
+        <div class="tl-body">
+          <div class="tl-meta">
+            <span class="tl-cat tl-cat--photo">日常</span>
+            <a class="tl-link" href="https://weibo.com/8001976332/QyvR1gyKT" target="_blank" rel="noopener">原帖 ↗</a>
+          </div>
+          <div class="tl-head">
+            <h3 class="tl-title">幸卓辉微博更新 ：追劇 · 4p</h3>
+            <button class="tl-toggle" type="button">展开<i>▾</i></button>
+          </div>
+          <div class="tl-fold"><div>
+            <p class="tl-desc">追劇</p>
+            <div class="tl-shots">
+              <img src="pics/幸卓辉wb-追劇-3.30.1.jpg" alt="微博更新 matt3.30 01">
+              <img src="pics/幸卓辉wb-追劇-3.30.2.jpg" alt="微博更新 matt3.30 02">
+              <img src="pics/幸卓辉wb-追劇-3.30.3.jpg" alt="微博更新 matt3.30 03">
+              <img src="pics/幸卓辉wb-追劇-3.30.4.jpg" alt="微博更新 matt3.30 04">
+            </div>
+          </div></div>
+        </div>
+      </article>
+
+      <article class="tl-item" id="tl-2603">
+        <div class="tl-date">03.26<span>2026</span></div>
+        <span class="tl-dot"></span>
+        <div class="tl-body">
+          <div class="tl-meta">
+            <span class="tl-cat tl-cat--photo">日常</span>
+            <a class="tl-link" href="https://weibo.com/8001976332/5280829849735277" target="_blank" rel="noopener">原帖 ↗</a>
+          </div>
+          <div class="tl-head">
+            <h3 class="tl-title">幸卓辉微博更新 ：來吃個飯唄 · 3p</h3>
+            <button class="tl-toggle" type="button">展开<i>▾</i></button>
+          </div>
+          <div class="tl-fold"><div>
+            <p class="tl-desc">來吃個飯唄</p>
+            <div class="tl-shots">
+              <img src="pics/幸卓辉wb-來吃個飯唄 ​​​-3.26.1.jpg" alt="微博更新 matt3.26 01">
+              <img src="pics/幸卓辉wb-來吃個飯唄 ​​​-3.26.2.jpg" alt="微博更新 matt3.26 02">
+              <img src="pics/幸卓辉wb-來吃個飯唄 ​​​-3.26.3.jpg" alt="微博更新 matt3.26 03">
+            </div>
+          </div></div>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="media__foot">
+      <span>默认只显示分类与标题 · 点「展开」看文案和图片</span>
+      <span>素材来源网络 · 仅供安利 · 侵删</span>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ===== 页脚 ===== -->
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot__big">幸章力</p>
+    <div class="foot__grid">
+      <div>
+        <h4>SITE MAP</h4>
+        <a href="#works">01 作品 / Works</a>
+        <a href="#magazine">02 杂志 / Magazine</a>
+        <a href="#business">03 商务 / Business</a>
+        <a href="#live">04 线下活动 / Offline</a>
+        <a href="#media">05 物料 / Archive</a>
+      </div>
+      <div>
+        <h4>ABOUT</h4>
+        <p>幸章力双人安利站，非官方粉丝向资料整理页面。</p>
+        <p>所有图片、剧照、作品信息版权归原权利方所有，仅作介绍与存档用途，不作商用。</p>
+      </div>
+      <div>
+        <h4>CONTACT</h4>
+        <p>素材勘误 / 资料补充欢迎联系 修伯网宣站@修伯_Online。</p>
+        <p>ISSUE DEC.31 · 2026</p>
+        <div class="barcode" style="margin-top:12px"></div>
+      </div>
+    </div>
+    <div class="foot__bar">
+      <span>© 2026 XING ZHANGLI FAN ARCHIVE — ALL IMAGES BELONG TO THEIR OWNERS</span>
+      <a href="#home" class="totop">↑ BACK TO TOP</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== 灯箱 ===== -->
+<div class="lb" id="lb">
+  <button class="lb__x" id="lbx">×</button>
+  <img id="lbimg" src="assets/duo-wall.jpg" alt="放大查看">
+  <div class="lb__cap" id="lbcap"></div>
+</div>
+
+<script>
+/* ===== 导航高亮 & 进度 ===== */
+(function(){
+  var links = Array.prototype.slice.call(document.querySelectorAll('#navlinks a'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  var prog = document.getElementById('prog');
+  var nav = document.getElementById('nav');
+
+  function onScroll(){
+    var y = window.scrollY || document.documentElement.scrollTop;
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    prog.style.width = (h > 0 ? (y / h) * 100 : 0) + '%';
+    nav.style.background = y > 40 ? 'rgba(6,7,12,.94)' : 'rgba(6,7,12,.82)';
+
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if (sec && sec.getBoundingClientRect().top <= 120) idx = i;
+    });
+    links.forEach(function(a, i){ a.classList.toggle('on', i === idx); });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+})();
+
+/* ===== 入场动画 ===== */
+(function(){
+  var els = document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){
+    els.forEach(function(el){ el.classList.add('in'); });
+    return;
+  }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, {threshold:0.12, rootMargin:'0px 0px -8% 0px'});
+  els.forEach(function(el){ io.observe(el); });
+})();
+
+/* ===== 作品：悬停切换预览 + 点击播放（每项独立音源） ===== */
+(function(){
+  var rows = Array.prototype.slice.call(document.querySelectorAll('.wrow'));
+  var img = document.getElementById('pimg');
+  var tag = document.getElementById('ptag');
+  var no = document.getElementById('pno');
+  var title = document.getElementById('ptitle');
+  var meta = document.getElementById('pmeta');
+  var audio = document.getElementById('paudio');
+  var btn = document.getElementById('pbtn');
+  var icon = document.getElementById('picon');
+  var bar = document.getElementById('pbar');
+  var fill = document.getElementById('pfill');
+  var track = document.getElementById('ptrack');
+  var timeEl = document.getElementById('ptime');
+  var player = document.getElementById('player');
+  if(!title || !audio) return;
+
+  var current = null;
+
+  function txt(el, v){ if(el) el.textContent = v; }
+  function mmss(s){
+    if(!isFinite(s) || s < 0) s = 0;
+    var m = Math.floor(s / 60), sec = Math.floor(s % 60);
+    return (m < 10 ? '0' : '') + m + ':' + (sec < 10 ? '0' : '') + sec;
+  }
+  function paint(row){
+    var t = row.querySelector('.wrow__t > i') || row.querySelector('.wrow__t');
+    var r = row.querySelector('.wrow__r');
+    var y = row.querySelector('.wrow__y');
+    var o = row.querySelector('.wrow__o');
+    var n = row.querySelector('.wrow__no');
+    var src = row.getAttribute('data-img');
+    if(t) txt(title, t.textContent);
+    if(meta) txt(meta, (r ? r.textContent : '—') + ' · ' + (y ? y.textContent : '—'));
+    if(no && n && o) txt(no, 'CASE ' + n.textContent + ' — ' + o.textContent);
+    if(tag && t) txt(tag, 'STILL / ' + t.textContent);
+    if(track && n && t) txt(track, n.textContent + ' ' + t.textContent + ' — ' + (o ? o.textContent : ''));
+    if(src && img && img.getAttribute('src') !== src){
+      img.style.opacity = '0';
+      var pre = new Image();
+      pre.onload = function(){ img.src = src; img.style.opacity = '1'; };
+      pre.onerror = function(){ img.style.opacity = '1'; };
+      pre.src = src;
+    }
+  }
+  function resetPlaying(){
+    rows.forEach(function(r){ r.classList.remove('playing'); });
+    if(btn) btn.classList.remove('on');
+    txt(icon, '▶');
+  }
+  function setEmpty(state){
+    if(player) player.classList.toggle('is-empty', state);
+  }
+  function load(row){
+    var src = row.getAttribute('data-audio');
+    if(!src){ setEmpty(true); return false; }
+    setEmpty(false);
+    if(audio.getAttribute('src') !== src){
+      audio.setAttribute('src', src);
+      audio.load();
+    }
+    return true;
+  }
+
+  rows.forEach(function(row){
+    row.addEventListener('mouseenter', function(){ paint(row); });
+    // 歌名后的微博小链接：只跳转，不触发播放
+    var go = row.querySelector('.wrow__go');
+    if(go){
+      go.addEventListener('click', function(e){ e.stopPropagation(); });
+    }
+    row.addEventListener('click', function(){
+      paint(row);
+      if(current === row && !audio.paused){ audio.pause(); return; }
+      current = row;
+      if(!load(row)) return;
+      var p = audio.play();
+      if(p && p.catch) p.catch(function(){ resetPlaying(); });
+    });
+  });
+
+  if(btn){
+    btn.addEventListener('click', function(){
+      if(!current) current = rows[0];
+      paint(current);
+      if(!audio.paused){ audio.pause(); return; }
+      if(!load(current)) return;
+      var p = audio.play();
+      if(p && p.catch) p.catch(function(){ resetPlaying(); });
+    });
+  }
+
+  audio.addEventListener('play', function(){
+    resetPlaying();
+    if(current) current.classList.add('playing');
+    if(btn) btn.classList.add('on');
+    txt(icon, '❚❚');
+  });
+  audio.addEventListener('pause', function(){
+    resetPlaying();
+  });
+  audio.addEventListener('timeupdate', function(){
+    var d = audio.duration || 0;
+    if(fill && d) fill.style.width = (audio.currentTime / d * 100) + '%';
+    if(timeEl) txt(timeEl, mmss(audio.currentTime) + ' / ' + mmss(d));
+  });
+  audio.addEventListener('ended', function(){
+    resetPlaying();
+    if(fill) fill.style.width = '0%';
+    if(timeEl) txt(timeEl, '00:00 / ' + mmss(audio.duration || 0));
+  });
+  audio.addEventListener('loadedmetadata', function(){
+    if(timeEl) txt(timeEl, '00:00 / ' + mmss(audio.duration || 0));
+  });
+  if(bar){
+    bar.addEventListener('click', function(e){
+      var d = audio.duration || 0;
+      if(!d) return;
+      var r = bar.getBoundingClientRect();
+      audio.currentTime = Math.max(0, Math.min(1, (e.clientX - r.left) / r.width)) * d;
+    });
+  }
+})();
+
+/* ===== 物料时间轴 · 折叠（默认只显示分类与标题） ===== */
+(function(){
+  document.querySelectorAll('.tl-item').forEach(function(item){
+    var btn = item.querySelector('.tl-toggle');
+    if(!btn) return;
+    btn.addEventListener('click', function(e){
+      e.stopPropagation();
+      var open = item.classList.toggle('open');
+      var label = btn.firstChild;
+      if(label && label.nodeType === 3) label.nodeValue = open ? '收起' : '展开';
+    });
+  });
+})();
+
+/* ===== 物料时间轴 · 快速跳转 ===== */
+(function(){
+  var jump = document.getElementById('tljump');
+  if(!jump) return;
+  var links = Array.prototype.slice.call(jump.querySelectorAll('a[data-tl]'));
+  links.forEach(function(a){
+    a.addEventListener('click', function(e){
+      e.preventDefault();
+      var t = document.getElementById(a.getAttribute('data-tl'));
+      if(!t) return;
+      t.scrollIntoView({behavior:'smooth', block:'start'});
+      if(history.replaceState) history.replaceState(null, '', '#' + a.getAttribute('data-tl'));
+    });
+  });
+  if(!('IntersectionObserver' in window)) return;
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(!en.isIntersecting) return;
+      links.forEach(function(a){
+        a.classList.toggle('on', a.getAttribute('data-tl') === en.target.id);
+      });
+    });
+  }, {rootMargin:'-170px 0px -58% 0px', threshold:0});
+  document.querySelectorAll('.tl-item').forEach(function(it){ io.observe(it); });
+})();
+
+/* ===== 物料时间轴 · 分类筛选（可多选，OR 关系） ===== */
+(function(){
+  var bar = document.getElementById('tlfilter');
+  if(!bar) return;
+  var btns = Array.prototype.slice.call(bar.querySelectorAll('.tl-fbtn'));
+  var countEl = document.getElementById('tlfcount');
+  var items = Array.prototype.slice.call(document.querySelectorAll('.tl-item'));
+  var jumpLinks = Array.prototype.slice.call(document.querySelectorAll('.tl-jump a[data-tl]'));
+  var active = [];
+
+  function catsOf(item){
+    var out = [];
+    item.querySelectorAll('.tl-cat').forEach(function(c){
+      var t = (c.textContent || '').toLowerCase();
+      if(t.indexOf('vlog') > -1) out.push('vlog');
+      else if(t.indexOf('直播') > -1) out.push('live');
+      else if(t.indexOf('花絮') > -1) out.push('bts');
+      else out.push('photo');
+    });
+    if(!out.length) out.push('photo');
+    return out;
+  }
+  items.forEach(function(it){ it.__cats = catsOf(it); });
+
+  function pad(n){ return (n < 10 ? '0' : '') + n; }
+
+  function apply(){
+    var shown = 0;
+    items.forEach(function(it){
+      var show = !active.length || it.__cats.some(function(c){ return active.indexOf(c) > -1; });
+      it.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    jumpLinks.forEach(function(a){
+      var t = document.getElementById(a.getAttribute('data-tl'));
+      a.style.display = (t && t.style.display === 'none') ? 'none' : '';
+    });
+    if(countEl) countEl.textContent = pad(shown) + ' / ' + pad(items.length);
+    btns.forEach(function(b){
+      var f = b.getAttribute('data-f');
+      b.classList.toggle('is-on', f === 'all' ? !active.length : active.indexOf(f) > -1);
+    });
+  }
+
+  btns.forEach(function(b){
+    b.addEventListener('click', function(){
+      var f = b.getAttribute('data-f');
+      if(f === 'all'){
+        active = [];
+      } else {
+        var i = active.indexOf(f);
+        if(i > -1) active.splice(i, 1);
+        else active.push(f);
+      }
+      apply();
+    });
+  });
+
+  apply();
+})();
+
+/* ===== 杂志 · 同刊多图折叠（仅一张完全展示） ===== */
+(function(){
+  document.querySelectorAll('.mgroup__deck').forEach(function(deck){
+    var shots = Array.prototype.slice.call(deck.querySelectorAll('.mshot'));
+    shots.forEach(function(shot){
+      shot.addEventListener('click', function(){
+        if(shot.classList.contains('on')){
+          var im = shot.querySelector('img');
+          var lb = document.getElementById('lb');
+          if(!lb || !im) return;
+          var mast = shot.querySelector('.mshot__mast');
+          var cap = shot.querySelector('.mshot__cap span');
+          document.getElementById('lbimg').src = im.src;
+          document.getElementById('lbcap').textContent =
+            (mast ? mast.textContent.trim() : '') + (cap ? '  ·  ' + cap.textContent.trim() : '');
+          lb.classList.add('open');
+          document.body.style.overflow = 'hidden';
+          return;
+        }
+        shots.forEach(function(s){ s.classList.remove('on'); });
+        shot.classList.add('on');
+      });
+    });
+  });
+})();
+
+/* ===== 灯箱 ===== */
+(function(){
+  var lb = document.getElementById('lb');
+  var lbimg = document.getElementById('lbimg');
+  var lbcap = document.getElementById('lbcap');
+  document.querySelectorAll('.tl-shots img').forEach(function(im){
+    im.addEventListener('click', function(e){
+      e.stopPropagation();
+      var item = im.closest('.tl-item');
+      var t = item ? item.querySelector('.tl-title') : null;
+      var d = item ? item.querySelector('.tl-date') : null;
+      var ds = '';
+      if(d){
+        ds = (d.childNodes[0] ? d.childNodes[0].textContent.trim() : '') +
+             (d.querySelector('span') ? ' · ' + d.querySelector('span').textContent.trim() : '');
+      }
+      lbimg.src = im.src;
+      lbcap.textContent = (ds ? ds + '  ·  ' : '') + (t ? t.textContent : '');
+      lb.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    });
+  });
+  function close(){
+    lb.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  document.getElementById('lbx').addEventListener('click', close);
+  lb.addEventListener('click', function(e){ if(e.target === lb) close(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') close(); });
+})();
+
+/* ===== 封面视差 ===== */
+(function(){
+  var photos = document.querySelectorAll('.collage [data-depth]');
+  if(window.matchMedia('(max-width:1080px)').matches) return;
+  var hero = document.querySelector('.hero');
+  hero.addEventListener('mousemove', function(e){
+    var r = hero.getBoundingClientRect();
+    var x = (e.clientX - r.left) / r.width - 0.5;
+    var y = (e.clientY - r.top) / r.height - 0.5;
+    photos.forEach(function(p){
+      var d = parseFloat(p.getAttribute('data-depth')) * 10;
+      p.style.transform = 'translate3d(' + (x * d) + 'px,' + (y * d) + 'px,0)';
+    });
+  });
+  hero.addEventListener('mouseleave', function(){
+    photos.forEach(function(p){ p.style.transform = ''; });
+  });
+})();
+/* ===== 点击图片：切换彩色 / 黑白（触屏同样可用） ===== */
+(function(){
+  document.addEventListener('click', function(e){
+    var im = e.target && e.target.closest ? e.target.closest('img') : null;
+    if(!im || im.id === 'lbimg') return;
+    im.classList.toggle('colorized');
+  });
+})();
+</script>
+</body>
+</html>
